@@ -1,10 +1,11 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Instagram, Camera, Cloud, ExternalLink, Heart } from 'lucide-react';
+import { Camera, Cloud, ExternalLink, Heart } from 'lucide-react';
+import { InstagramIcon } from './InstagramIcon';
 
 const collaborations = [
   {
-    icon: <Instagram size={28} />,
+    icon: <InstagramIcon size={28} />,
     title: 'Instagram Content',
     category: 'Social Media',
     desc: 'Lifestyle, fashion & travel reels that hit 50K+ impressions consistently with authentic storytelling.',

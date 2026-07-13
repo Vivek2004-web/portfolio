@@ -1,5 +1,6 @@
 import React from 'react';
-import { Mail, Instagram, Heart } from 'lucide-react';
+import { Mail, Heart } from 'lucide-react';
+import { InstagramIcon } from './InstagramIcon';
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();
@@ -33,7 +34,7 @@ export default function Footer() {
             aria-label="Instagram"
             style={{ '--sl-hover': '#e1306c' }}
           >
-            <Instagram size={18} />
+          <InstagramIcon size={18} />
           </a>
           <a
             href="mailto:viveksalaria@example.com"

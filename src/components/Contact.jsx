@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Mail, Instagram, Send, CheckCircle2, MapPin, Sparkles } from 'lucide-react';
+import { Mail, Send, CheckCircle2, MapPin, Sparkles } from 'lucide-react';
+import { InstagramIcon } from './InstagramIcon';
 
 export default function Contact() {
   const [formData, setFormData] = useState({ name: '', email: '', message: '' });
@@ -75,7 +76,7 @@ export default function Contact() {
 
             <div className="glass-card contact-info-item">
               <div className="contact-icon-wrapper" style={{ color: '#e1306c', background: 'rgba(225,48,108,0.1)', borderColor: 'rgba(225,48,108,0.2)' }}>
-                <Instagram size={20} />
+                <InstagramIcon size={20} />
               </div>
               <div>
                 <div className="contact-info-title">Instagram</div>

@@ -1,8 +1,9 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import {
-  GraduationCap, Instagram, Camera, Cloud, Star, Zap, Heart, Users
+  GraduationCap, Camera, Cloud, Star, Zap, Heart, Users
 } from 'lucide-react';
+import { InstagramIcon } from './InstagramIcon';
 
 export default function About() {
   const containerVariants = {
@@ -16,7 +17,7 @@ export default function About() {
   };
 
   const highlights = [
-    { icon: <Instagram size={22} />, label: 'Influencer', desc: '50K+ followers across platforms, creating engaging lifestyle & fashion content.', color: '#e1306c' },
+    { icon: <InstagramIcon size={22} />, label: 'Influencer', desc: '50K+ followers across platforms, creating engaging lifestyle & fashion content.', color: '#e1306c' },
     { icon: <Camera size={22} />, label: 'Model', desc: 'Brand collaborations, editorial shoots, and fashion campaigns.', color: '#8b5cf6' },
     { icon: <GraduationCap size={22} />, label: 'B.Tech CSE', desc: 'Cloud Computing specialization · 3rd Year · Passionate about tech & the future.', color: '#06b6d4' },
     { icon: <Cloud size={22} />, label: 'Cloud Tech', desc: 'Learning AWS, DevOps, and modern cloud infrastructure hands-on.', color: '#10b981' },

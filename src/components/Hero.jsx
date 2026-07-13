@@ -1,6 +1,7 @@
 import React, { useEffect, useRef } from 'react';
 import { motion } from 'framer-motion';
-import { Instagram, Star, Sparkles } from 'lucide-react';
+import { Star, Sparkles } from 'lucide-react';
+import { InstagramIcon } from './InstagramIcon';
 import vivekPhoto from '../assets/vivek.png';
 
 export default function Hero() {
@@ -133,7 +134,7 @@ export default function Hero() {
             animate={{ y: [0, -10, 0] }}
             transition={{ duration: 3.5, repeat: Infinity, ease: 'easeInOut' }}
           >
-            <Instagram size={16} />
+            <InstagramIcon size={16} />
             <span>50K+ Followers</span>
           </motion.div>
 
