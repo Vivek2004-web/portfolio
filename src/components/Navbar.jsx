@@ -29,7 +29,7 @@ export default function Navbar({ activeSection, theme, toggleTheme }) {
   const navItems = [
     { name: 'Home', id: 'home' },
     { name: 'About', id: 'about' },
-    { name: 'Projects', id: 'projects' },
+    { name: 'My World', id: 'projects' },
     { name: 'Contact', id: 'contact' }
   ];
 
@@ -64,7 +64,7 @@ export default function Navbar({ activeSection, theme, toggleTheme }) {
           {/* Logo */}
           <a href="#home" className="logo" onClick={(e) => handleNavClick(e, 'home')}>
             <h2 style={{ margin: 0, fontWeight: 800 }}>
-              <span className="accent-text">Portfolio</span>
+              <span className="accent-text">Vivek</span>
               <span style={{ color: 'var(--accent-cyan)' }}>.</span>
             </h2>
           </a>
